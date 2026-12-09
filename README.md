@@ -20,10 +20,10 @@ This is the recommended method for most users.
 
 Navigate to the [latest release page](https://github.com/savalione/go-mirror-zig/releases/latest).
 
-Download the archive for your operating system and architecture (e.g., `go-mirror-zig-v1.2.8-linux-amd64.tar.gz`).
+Download the archive for your operating system and architecture (e.g., `go-mirror-zig-v1.2.10-linux-amd64.tar.gz`).
 Extract the archive.
 ```sh
-tar -xvzf go-mirror-zig-v1.2.8-linux-amd64.tar.gz
+tar -xvzf go-mirror-zig-v1.2.10-linux-amd64.tar.gz
 ```
 
 Run the application. You can verify it's working by checking the version or help output.
