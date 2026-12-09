@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+### Security
+- Updated Go version (`1.27.4` - `1.27.5`)
+- Updated the `golang.org/x/crypto` library (`v0.59.0` -> `v0.60.0`)
+- Updated the `golang.org/x/net` library (`v0.62.0` -> `v0.64.0`)
+
 ## [1.2.9] - 2026-11-14
 ### Fixed
 - Fixed file permissions for temp files that were renamed (`0600` -> `0664`, see #26)
